@@ -1,6 +1,130 @@
 {
   "months": [
     {
+      "month": "2026-11",
+      "through": null,
+      "projects": [
+        {
+          "slug": null,
+          "title": "This portfolio",
+          "commits": 16,
+          "highlights": [
+            {
+              "type": "content",
+              "text": "Switchboard demo, a TechOps outage ticket handed to Switchboard"
+            },
+            {
+              "type": "content",
+              "text": "Resume adds Switchboard and the TechOps test count"
+            },
+            {
+              "type": "content",
+              "text": "TechOps test count is 251"
+            },
+            {
+              "type": "content",
+              "text": "Add Switchboard; refresh TechOps screenshot and demo"
+            }
+          ]
+        },
+        {
+          "slug": "switchboard",
+          "title": "Switchboard",
+          "commits": 15,
+          "highlights": [
+            {
+              "type": null,
+              "text": "New screenshots for the case-file design"
+            },
+            {
+              "type": null,
+              "text": "Case-file redesign"
+            },
+            {
+              "type": null,
+              "text": "Rename to Switchboard; the fictional company is now Vantimere Cloud"
+            },
+            {
+              "type": null,
+              "text": "Structured askedFor in the draft, and a fresh dev run"
+            }
+          ]
+        },
+        {
+          "slug": "techops-command-center",
+          "title": "TechOps Command Center",
+          "commits": 13,
+          "highlights": [
+            {
+              "type": "security",
+              "text": "Upgrade Next.js to 16.4.6 and apply audit fixes"
+            },
+            {
+              "type": null,
+              "text": "Bring the test counts up to date"
+            },
+            {
+              "type": null,
+              "text": "New screenshots and demo GIF for the mission-control design"
+            },
+            {
+              "type": null,
+              "text": "Mission-control redesign"
+            }
+          ]
+        },
+        {
+          "slug": "stack-city",
+          "title": "Stack City",
+          "commits": 5,
+          "highlights": [
+            {
+              "type": "feat",
+              "text": "Add beta campaign replays and scorecards"
+            },
+            {
+              "type": "ci",
+              "text": "Add pinned CodeQL analysis"
+            },
+            {
+              "type": null,
+              "text": "Enable manual beta quality checks"
+            },
+            {
+              "type": null,
+              "text": "Prepare Stack City public beta"
+            }
+          ]
+        },
+        {
+          "slug": "homelab-commander",
+          "title": "HomeLab Commander",
+          "commits": 3,
+          "highlights": [
+            {
+              "type": "fix",
+              "text": "Override vulnerable minimatch in lint tooling"
+            },
+            {
+              "type": "test",
+              "text": "Unmount rendered components after each test"
+            }
+          ]
+        },
+        {
+          "slug": "coachrhythm",
+          "title": "CoachRhythm",
+          "commits": 1,
+          "highlights": [
+            {
+              "type": "docs",
+              "text": "Match README to the 35 migrations and 543-exercise library"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "month": "2026-10",
       "through": null,
       "projects": [
