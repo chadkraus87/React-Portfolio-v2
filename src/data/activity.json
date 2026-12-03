@@ -1,6 +1,6 @@
 {
-  "from": "2026-09-09",
-  "to": "2026-12-02",
+  "from": "2026-09-10",
+  "to": "2026-12-03",
   "repos": {
     "techops-command-center": {
       "total": 13,
@@ -37,10 +37,10 @@
       ]
     },
     "coachrhythm": {
-      "total": 14,
+      "total": 12,
       "weeks": [
-        2,
         3,
+        0,
         0,
         8,
         0,
@@ -54,9 +54,9 @@
       ]
     },
     "homelab-commander": {
-      "total": 5,
+      "total": 4,
       "weeks": [
-        1,
+        0,
         0,
         0,
         0,
@@ -71,9 +71,9 @@
       ]
     },
     "stack-city": {
-      "total": 12,
+      "total": 9,
       "weeks": [
-        3,
+        0,
         0,
         0,
         2,
