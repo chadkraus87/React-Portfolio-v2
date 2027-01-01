@@ -1,6 +1,18 @@
 {
   "months": [
     {
+      "month": "2026-12",
+      "through": null,
+      "projects": [
+        {
+          "slug": null,
+          "title": "This portfolio",
+          "commits": 1,
+          "highlights": []
+        }
+      ]
+    },
+    {
       "month": "2026-11",
       "through": null,
       "projects": [
