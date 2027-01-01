@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2027-01-01",
   "sites": {
     "techops-command-center": {
-      "measured": "2026-12-02",
+      "measured": "2027-01-01",
       "formFactor": "mobile",
-      "performance": 74,
+      "performance": 85,
       "accessibility": 96,
       "bestPractices": 100,
       "seo": 100
     },
     "coachrhythm": {
-      "measured": "2026-12-02",
+      "measured": "2027-01-01",
       "formFactor": "mobile",
-      "performance": 96,
+      "performance": 82,
       "accessibility": 95,
       "bestPractices": 96,
       "seo": 91
@@ -26,15 +26,15 @@
       "seo": 100
     },
     "deskdaemon": {
-      "measured": "2026-12-02",
+      "measured": "2027-01-01",
       "formFactor": "mobile",
-      "performance": 98,
+      "performance": 99,
       "accessibility": 100,
       "bestPractices": 100,
       "seo": 100
     },
     "stack-city": {
-      "measured": "2026-12-02",
+      "measured": "2027-01-01",
       "formFactor": "mobile",
       "performance": 98,
       "accessibility": 90,
@@ -50,15 +50,15 @@
       "seo": 100
     },
     "leonida-loft": {
-      "measured": "2026-12-02",
+      "measured": "2027-01-01",
       "formFactor": "mobile",
-      "performance": 59,
+      "performance": 69,
       "accessibility": 100,
       "bestPractices": 100,
       "seo": 100
     },
     "switchboard": {
-      "measured": "2026-12-02",
+      "measured": "2027-01-01",
       "formFactor": "mobile",
       "performance": 96,
       "accessibility": 100,
